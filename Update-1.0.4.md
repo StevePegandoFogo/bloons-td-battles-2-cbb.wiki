@@ -258,4 +258,4 @@ Corrigido o problema em que os ícones de notificação eram exibidos incorretam
 
 
 
-Fiquem incríveis e um muito Boas Festas a todos vocês!
+Fiquem bem e um muito Boas Festas a todos vocês!
